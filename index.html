@@ -1,54 +1,264 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Makumbi Holdings</title>
+    <meta name="description" content="Welcome to Makumbi Holdings. Discover our products, services and business activities.">
+    <title>Makumbi Holdings | Growing Together</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
-        <h1>MAKUMBI HOLDINGS</h1>
-        <p>Growing Together, Building the Future.</p>
+        <div class="header-content">
+            <div class="brand">
+                <h1>MAKUMBI HOLDINGS</h1>
+                <p>Growing Together, Building the Future.</p>
+            </div>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#products">Products</a>
-            <a href="#contact">Contact</a>
-        </nav>
+            <nav aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#businesses">Our Businesses</a>
+                <a href="#products">Products</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <section id="home">
-            <h2>Welcome to Makumbi Holdings</h2>
-            <p>Your trusted partner in quality products and services.</p>
-            <button onclick="alert('Welcome to Makumbi Holdings!')">
-                Explore Our Business
-            </button>
+
+        <!-- HOME SECTION -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p>WELCOME TO MAKUMBI HOLDINGS</p>
+                <h2>Growing Businesses.<br>Creating Opportunities.</h2>
+                <p>
+                    Your trusted partner in quality products,
+                    reliable services and sustainable growth.
+                </p>
+                <a href="#businesses" class="btn">Explore Our Businesses</a>
+            </div>
         </section>
 
+        <!-- ABOUT SECTION -->
         <section id="about">
-            <h2>About Us</h2>
-            <p>Makumbi Holdings is committed to quality, growth and excellent customer service.</p>
+            <h2>About Makumbi Holdings</h2>
+            <p>
+                Makumbi Holdings is a growing business enterprise
+                committed to providing quality products and services.
+                We believe in innovation, customer satisfaction,
+                responsible business practices and long-term growth.
+            </p>
+
+            <div class="about-details">
+                <div>
+                    <h3>Our Vision</h3>
+                    <p>
+                        To build a successful and trusted business group
+                        that creates lasting value and opportunities.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Our Mission</h3>
+                    <p>
+                        To deliver quality products and services while
+                        building strong relationships with our customers.
+                    </p>
+                </div>
+            </div>
         </section>
 
+        <!-- FOUNDER SECTION -->
+        <section id="founder" class="founder-section">
+            <h2>Meet the Founder</h2>
+
+            <div class="founder-content">
+                <img
+                    src="https://photos.fife.usercontent.google.com/pw/AP1GczP0CeneMSKfRjzEfDqcrDZYxTX5OcIxsR81hAgqRlpGrdpO1NLje_H3=w316-h364-s-no-gm?authuser=0"
+                    alt="Founder of Makumbi Holdings"
+                >
+
+                <div class="founder-text">
+                    <h3>Hassan Makumbi</h3>
+                    <p><strong>Founder &amp; Director</strong></p>
+                    <p>
+                        Welcome to Makumbi Holdings. Our vision is to build
+                        sustainable businesses, create opportunities and
+                        deliver quality products and services.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BUSINESSES SECTION -->
+        <section id="businesses">
+            <h2>Our Businesses</h2>
+            <p>Discover the different business activities under Makumbi Holdings.</p>
+
+            <div class="business-grid">
+
+                <article class="business-card">
+                    <h3>Poultry</h3>
+                    <p>Quality poultry products and related services.</p>
+                    <a href="#products">Explore Products</a>
+                </article>
+
+                <article class="business-card">
+                    <h3>Liquid Soap</h3>
+                    <p>Quality liquid soap products for everyday cleaning needs.</p>
+                    <a href="#products">Explore Products</a>
+                </article>
+
+                <article class="business-card">
+                    <h3>Future Ventures</h3>
+                    <p>
+                        More business activities and opportunities will
+                        be introduced as we grow.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PRODUCTS SECTION -->
         <section id="products">
             <h2>Our Products</h2>
-            <p>Explore our poultry and liquid soap products.</p>
+            <p>Explore our current product categories.</p>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <div class="product-placeholder">Poultry Products</div>
+
+                    <h3>Poultry Products</h3>
+                    <p>Explore our range of poultry products at Makumbi Holdings.</p>
+
+                    <ul>
+                        <li>Fresh Eggs</li>
+                        <li>Local Chickens</li>
+                        <li>Ducks</li>
+                        <li>Turkeys</li>
+                    </ul>
+
+                    <p>More poultry products will be added as our business grows.</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-placeholder">Liquid Soap</div>
+
+                    <h3>Liquid Soap Products</h3>
+                    <p>Explore our range of quality liquid soap products for everyday use.</p>
+
+                    <ul>
+                        <li>Dishwashing Liquid Soap</li>
+                        <li>Multipurpose Liquid Soap</li>
+                        <li>Handwashing Liquid Soap</li>
+                        <li>Floor Cleaning Liquid Soap</li>
+                        <li>Toilet Cleaning Liquid Soap</li>
+                    </ul>
+
+                    <p>More products, sizes and prices will be introduced as we grow.</p>
+                </article>
+
+            </div>
         </section>
 
+        <!-- CONTACT SECTION -->
         <section id="contact">
-            <h2>Contact Us</h2>
-            <p>We would love to hear from you.</p>
+            <h2>Contact Makumbi Holdings</h2>
+            <p>We welcome your questions, enquiries and business opportunities.</p>
+
+            <div class="contact-details">
+
+                <p><strong>Founder &amp; Director:</strong> Hassan Makumbi</p>
+
+                <p>
+                    <strong>Phone:</strong>
+                    <a href="tel:+256778633277">0788633277</a>
+                </p>
+
+                <p>
+                    <strong>WhatsApp:</strong>
+                    <a href="https://wa.me/256778633277" target="_blank" rel="noopener noreferrer">
+                        Chat with us on WhatsApp
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Main Email:</strong>
+                    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hassanmakumbi5@gmail.com"
+                       target="_blank" rel="noopener noreferrer">
+                        hassanmakumbi5@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Alternative Email:</strong>
+                    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hassanmakumbi46@gmail.com"
+                       target="_blank" rel="noopener noreferrer">
+                        hassanmakumbi46@gmail.com
+                    </a>
+                </p>
+
+                <p><strong>Location:</strong> Jinja, Uganda</p>
+
+            </div>
         </section>
+
     </main>
 
+    <!-- FOOTER -->
     <footer>
         <p>&copy; 2026 Makumbi Holdings. All rights reserved.</p>
+        <p>Growing Together, Building the Future.</p>
     </footer>
 
+    <!-- CUSTOMER LIVE CHAT -->
+    <div id="chat-widget">
+
+        <button id="chat-toggle" type="button">
+            Chat with Makumbi Holdings
+        </button>
+
+        <div id="chat-window" hidden>
+
+            <div class="chat-header">
+                <h3>Makumbi Holdings</h3>
+                <button id="chat-close" type="button" aria-label="Close chat">×</button>
+            </div>
+
+            <div id="chat-messages" aria-live="polite">
+                <p>Welcome! How can we help you today?</p>
+            </div>
+
+            <form id="chat-form">
+
+                <input
+                    type="text"
+                    id="visitor-name"
+                    placeholder="Your name"
+                    autocomplete="name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="chat-message"
+                    placeholder="Type your message..."
+                    required
+                >
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </div>
+    </div>
+
     <script src="script.js"></script>
+
 </body>
 </html>
